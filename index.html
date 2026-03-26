@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nooré Cosmetics Pakistan | Premium Beauty Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="top-bar">
+      <p>Nationwide Delivery in Pakistan | Cash on Delivery (COD) Available</p>
+    </header>
+
+    <nav class="navbar">
+      <div class="brand">Nooré Cosmetics</div>
+      <ul>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#benefits">Why Us</a></li>
+        <li><a href="#checkout">Checkout</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Elegant Beauty Essentials for Pakistan</h1>
+        <p>
+          Discover authentic, skin-loving cosmetics curated for Pakistani tones,
+          weather, and style—delivered with care.
+        </p>
+        <a href="#products" class="btn btn-primary">Shop Collection</a>
+      </div>
+    </section>
+
+    <main>
+      <section id="products" class="section">
+        <div class="section-heading">
+          <h2>Best Sellers</h2>
+          <p>Premium formulas, long wear, and graceful finishes.</p>
+        </div>
+
+        <div class="products-grid" id="productGrid"></div>
+      </section>
+
+      <section id="benefits" class="section benefits">
+        <div class="benefit-card">
+          <h3>100% Authentic</h3>
+          <p>Sourced from trusted global and local cosmetic distributors.</p>
+        </div>
+        <div class="benefit-card">
+          <h3>Pakistan-Wide Delivery</h3>
+          <p>Fast shipping to Lahore, Karachi, Islamabad, and beyond.</p>
+        </div>
+        <div class="benefit-card">
+          <h3>Easy Payments</h3>
+          <p>Choose Cash on Delivery or secure Bank Debit Card payments.</p>
+        </div>
+      </section>
+
+      <section id="checkout" class="section checkout">
+        <div class="section-heading">
+          <h2>Checkout</h2>
+          <p>Review your cart and choose a payment method.</p>
+        </div>
+
+        <div class="checkout-layout">
+          <div class="cart-box">
+            <h3>Your Cart</h3>
+            <ul id="cartItems" class="cart-items"></ul>
+            <div class="cart-total">
+              <span>Total:</span>
+              <strong id="totalPrice">PKR 0</strong>
+            </div>
+          </div>
+
+          <form class="payment-form" id="orderForm">
+            <h3>Delivery & Payment</h3>
+            <label>
+              Full Name
+              <input type="text" name="fullname" placeholder="e.g., Ayesha Khan" required />
+            </label>
+            <label>
+              Phone Number
+              <input type="tel" name="phone" placeholder="03XX-XXXXXXX" required />
+            </label>
+            <label>
+              City
+              <input type="text" name="city" placeholder="Karachi" required />
+            </label>
+            <label>
+              Delivery Address
+              <textarea name="address" rows="3" placeholder="House #, Street, Area" required></textarea>
+            </label>
+
+            <fieldset>
+              <legend>Payment Method</legend>
+              <label class="radio">
+                <input type="radio" name="payment" value="Cash on Delivery" checked />
+                Cash on Delivery (COD)
+              </label>
+              <label class="radio">
+                <input type="radio" name="payment" value="Bank Debit Card" />
+                Bank Debit Card
+              </label>
+            </fieldset>
+
+            <button type="submit" class="btn btn-primary">Place Order</button>
+            <p class="order-message" id="orderMessage"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Nooré Cosmetics Pakistan. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
